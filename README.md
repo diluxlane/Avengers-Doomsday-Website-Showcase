@@ -2,6 +2,8 @@
 
 # AVENGERS: DOOMSDAY
 
+Inspired by Gireesh Kumar Reddy.
+
 ### An unofficial fan experience.
 
 A cinematic scroll-driven fan tribute, presented by Zyberlane.
@@ -54,6 +56,5 @@ showcase.
 
 ## Rights & Attribution
 
-- Adapted from the original work by Gireesh Kumar Reddy, credited. Reuse permission was given verbally by the original author and does not replace any third-party rights.
 - This is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by Marvel Studios, Marvel Entertainment or The Walt Disney Company. All related names, characters and imagery belong to their respective owners.
 - Presentation and management: Zyberlane.
